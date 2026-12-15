@@ -3,7 +3,7 @@
 ![make.fun](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-51dd9972.svg)
 ![status](https://img.shields.io/badge/strategy-defensive%20rotation-blue)
 
-Entry for the [Free Solana Hourly Bars Sprint](https://make.fun/c/u-kestrel-forge-free-solana-hourly-51dd9972)
+Entry for the [Free Solana Hourly Bars Sprint](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-51dd9972)
 on make.fun: a long-only hourly trading bot scored on net PnL over a 72-hour
 forward window.
 
